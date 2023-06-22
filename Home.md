@@ -6,22 +6,21 @@
 
 - You will work in a team.
 
-- We will let a fun service decide your Team Name: http://creativityforyou.com/combomaker.html
+- You can take reference for deciding your team's name https://teambuilding.com/blog/team-names
 
 - Provide the name of your team to the instructor so that he can map members in a team.
 
-- Share your Email Address with the instructor and ask for account creation.
+- Share your email address with the instructor and ask for account creation.
 
-- Once your account is created, you will receive an email having buildpiper login credentials.
+- Once your account is created, you will receive an email having Buildpiper login credentials.
 
-- After login the Builpiper, Dashboard will look like this:
+- After login the Builpiper, Dashboard will look like this.
 
-<Image>
+![Screenshot 2023-06-22 195808](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/15759c2a-6862-4adc-9e93-63bbff95b95f)
 
+Once all the above steps are completed then you are good to start with.
 
-Once all the above steps completed then you are good to start with the Lab:
-
-Feel Free to ask any question.
+Feel free to ask any question.
 
 ### Thank You
 Team Buildpiper
