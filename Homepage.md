@@ -1,6 +1,4 @@
-# Homepage
-
-## Buildpiper Workshop
+# Buildpiper Workshop
 
 ## Before you begin:
 
