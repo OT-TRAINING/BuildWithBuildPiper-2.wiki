@@ -56,7 +56,7 @@ Step 7: Select the following details below.
 
 Step 8: Click on `Save and Continue`.
 
-## **Build **
+## **Build**
 
 - Now, click on Configure Build.
 
