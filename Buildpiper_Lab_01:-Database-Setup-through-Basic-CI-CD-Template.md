@@ -16,25 +16,29 @@ Prerequisites
 
 Follow the steps below for onboarding the database.
 
-Step 1: Create your environment by clicking on your application name and select the Environment Overview.
+Step 1: Let's integrate [Repository](https://github.com/opstree/OT-Microservices) with the buildpiper.
 
 <image>
 
-Step 2: 
+Step 2: Click on the `Add Repo` and select the `Github`.
 
 <image>
 
-Step 3: Click on Service Overview in your teamname-application and Create a Service.
+Step 3: Enter the following details and you can keep blank the `Secrets` as it is a public repo.
 
 <image>
 
-Step 4: Enter your service name and then click on `Save & Continue`.
+Step 4: Click on Service Overview in your teamname-application and Create a Service.
+
+<image>
+
+Step 5: Enter your service name and then click on `Save & Continue`.
 
 - Follow this naming convention `<yourteamname>-db`
 
 <image>
 
-Step 5: Select the following details below. 
+Step 6: Select the following details below. 
 
 - Environment: dev
 
@@ -44,15 +48,15 @@ Step 5: Select the following details below.
 
 <image>
 
-Step 6: Click on `Save and Continue`.
+Step 7: Click on `Save and Continue`.
 
-Step 7: Now, click on Configure Build.
+Step 8: Now, click on Configure Build.
 
 <image>
 
-Step 8: Select the OT-Microservice : https://github.com/opstree/OT-Microservices and click on Load Branches.
+Step 9: Select the OT-Microservice : https://github.com/opstree/OT-Microservices and click on Load Branches.
 
-Step 9: Select the following details below:
+Step 10: Select the following details below:
 
 - Select Branch: Master
 
