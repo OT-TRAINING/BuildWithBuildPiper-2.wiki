@@ -56,7 +56,7 @@ Step 7: Select the following details below.
 
 Step 8: Click on `Save and Continue`.
 
-Step 9: Build 
+## **Build **
 
 - Now, click on Configure Build.
 
@@ -98,7 +98,7 @@ Step 9: Build
 
 ![Screenshot 2023-06-23 004244](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/4c55d110-4f12-40ef-b1f7-6581e79ecf53)&nbsp;
 
-## **Step 10: Now, we will proceed with the deployment.**
+## **Deployment**
  
 - To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So return to your previous tab for BuildPiper-UI section.
 
