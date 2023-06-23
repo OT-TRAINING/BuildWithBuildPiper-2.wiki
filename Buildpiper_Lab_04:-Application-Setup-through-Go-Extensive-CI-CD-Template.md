@@ -26,22 +26,19 @@ Follow the steps below for onboarding the application.
 
 - Select `Go-Extensive-CI` template from the dropdown and Click on `Save & Continue`.
 
-![image (2)](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/135954860/320567a0-8fdb-4571-bbb0-90971773d5ed)
+![Screenshot 2023-06-23 113435](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/f91158a7-0175-417d-8e56-9db02bec40d0)&nbsp;
 
+- You can validate your updated job template. You can click on `Build` and then `Trigger Build`.
 
-- You can validate your updated job template once it is updated. You can click on `Build` and then `Trigger Build`.
-
-![image (3)](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/135954860/c136978a-baed-4194-ad48-fb687cbf61b0)
-
+![Screenshot 2023-06-23 113925](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/8647639d-4e31-4bf4-9db6-cc84326ee3e1)&nbsp;
 
 - Scroll down and click on Build#{BuildNumber} to check the status and logs of the Build Image.
 
-![image (4)](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/135954860/26cbabad-ddf5-4629-87fd-19077d946820)
+![Screenshot 2023-06-23 115320](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/cc332759-3833-467b-9f16-a3addb19952e)&nbsp;
 
 - As we can see that our Build Job completed successfully. 
-![image (5)](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/135954860/2af5fdae-4112-4486-a14b-8442d32e7d3c)
 
-
+![Screenshot 2023-06-23 114825](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/de648bf2-8be5-40d6-af30-3dd20f3ef3a8)&nbsp;
 
 ## **Deployment**
 
@@ -49,11 +46,11 @@ Follow the steps below for onboarding the application.
 
   - tag: latest
 
-![image (7)](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/135954860/3a2a4d60-fdd8-4c49-b688-99ea45cfcfa0)
+![Screenshot 2023-06-23 115741](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/3f616903-f603-4790-a0b0-70141cb4583f)&nbsp;
 
 - For checking the running status of your deploy details. Click on History.
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/135954860/39f7f5a3-5907-4928-bf97-4b7bce84cba9)
+![Screenshot 2023-06-23 120139](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/94194943-43a9-4686-a669-02fa242ddec1)&nbsp;
 
 - After clicking on deploy and then on the latest build. You can see the logs.
 
@@ -61,8 +58,7 @@ Follow the steps below for onboarding the application.
 
 - You can also visualize your pod deployment by clicking on the Monitoring icon.
 
-![Screenshot 2023-06-23 033900](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/47cb0e2d-a0ec-42ea-9f99-1c0508be66e3)
-&nbsp;
+![Screenshot 2023-06-23 033900](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/47cb0e2d-a0ec-42ea-9f99-1c0508be66e3)&nbsp;
 
 ![Screenshot 2023-06-23 033709](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/0ffc2f0b-7483-4218-bb16-81f8938e9d0a)&nbsp;
 
