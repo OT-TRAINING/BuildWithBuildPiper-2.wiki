@@ -84,6 +84,39 @@ Step 4: Click on `Save and Continue`.
 
 ## **Deployment**
  
+---
+**Note** 
+
+Before proceeding ahead with the deployment. We need to need to update a config.yaml
+
+- Let's say first we are creating it for dev environment. We need to click on your teamname-application and then Environment Overview.
+
+![Screenshot 2023-06-23 180107](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/942cb86c-b1ab-4115-989c-0917ccdf4acd)&nbsp;
+
+- Click on `CONFIG MAPS` and and then `Add ConfigMap`
+
+![Screenshot 2023-06-23 181026](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/d1716adc-4a99-4f4a-ae04-4731f32a407a)&nbsp;
+
+- Select the Upload a file against a Key. Enter the Key name e.g.:employee.cfg and upload a file with the below context e.g.:config.yaml.
+
+```
+---
+elasticsearch:
+  enabled: true
+  host: http://empms-es:9200
+  username: elastic
+  password: elastic
+
+employee:
+  api_port: "8083"
+
+```
+
+![Screenshot 2023-06-23 181520](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/d51c7bc2-871e-4401-9e13-6ba5d17cd6a0)&nbsp;
+
+- Click on Save.
+---
+
 - To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So return to your previous tab for BuildPiper-UI section.
 
 ![Screenshot 2023-06-23 004933](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/ad6e6ae4-febd-457e-bc47-60b8bc07528c)&nbsp;
