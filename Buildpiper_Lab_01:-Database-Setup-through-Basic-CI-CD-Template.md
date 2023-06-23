@@ -163,4 +163,4 @@ Step 8: Click on `Save and Continue`.
 
 ![Screenshot 2023-06-23 041747](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/d51f3f80-0b8d-4bb0-9e93-60e4b711df07)&nbsp;
 
-## Hurrayy!!! Microservice Build and Deployment has been done with the Basic CI/CD. 
+## Hurrayy!!! Microservice Build and Deployment has been done with the Basic CI/CD.. 
