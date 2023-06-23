@@ -1,6 +1,6 @@
 # Application Setup
 
-As we are already done with the Basic CI/CD. Let's move ahead with the Extensive CI/CD. We will use the [Repo Link](https://github.com/opstree/OT-Microservices).
+As we are already done with the Basic CI/CD. Let's move ahead with the Go-Extensive CI/CD. We will use the [Repo Link](https://github.com/opstree/OT-Microservices).
 
 ### Let's Begin
 
@@ -24,7 +24,7 @@ Follow the steps below for onboarding the application.
 
 ![Screenshot 2023-06-23 023055](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/8807e7ef-7c8b-4977-ae86-81d8c3518989)&nbsp;
 
-- Select `Extensive-CI` template from the dropdown and Click on `Save & Continue`.
+- Select `Go-Extensive-CI` template from the dropdown and Click on `Save & Continue`.
 
 ![Screenshot 2023-06-23 023532](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/bb992a4d-f850-44bc-b56c-9d5e0f444b12)&nbsp;
 
@@ -64,4 +64,4 @@ Follow the steps below for onboarding the application.
 
 ![Screenshot 2023-06-23 033709](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/0ffc2f0b-7483-4218-bb16-81f8938e9d0a)&nbsp;
 
-## Hurrayy!!! Microservice Build and Deployment has been done with the Extensive CI/CD. 
+## Hurrayy!!! Microservice Build and Deployment has been done with the Go-Extensive CI/CD. 
