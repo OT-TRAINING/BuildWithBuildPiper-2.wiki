@@ -58,7 +58,7 @@ Follow the steps below for onboarding the application.
 
 - You can also visualize your pod deployment by clicking on the Monitoring icon.
 
-![Screenshot 2023-06-23 033900](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/47cb0e2d-a0ec-42ea-9f99-1c0508be66e3)&nbsp;
+![Screenshot 2023-06-23 121322](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/2e2e8531-dc27-49a3-8a21-977b0b7f39b5)&nbsp;
 
 ![Screenshot 2023-06-23 033709](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/0ffc2f0b-7483-4218-bb16-81f8938e9d0a)&nbsp;
 
