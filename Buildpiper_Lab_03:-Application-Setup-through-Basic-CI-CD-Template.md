@@ -124,9 +124,43 @@ Step 4: Click on `Save and Continue`.
 
 ![Screenshot 2023-06-23 005428](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/e8c35d6a-1d71-439c-9d41-b71ebf977218)&nbsp;
 
-- Leave all the values as default and then click on Submit.
+- Enter the provided ConfigMap details and then click on Continue.
 
-![Screenshot 2023-06-23 005556](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/96c19219-dbe2-4891-9d2c-694f0cf522c5)&nbsp;
+  - ConfigMap Name: employee-cfg
+
+  - Volume Mount Path: /root/config
+
+![Screenshot 2023-06-23 130021](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/0a5a3b22-616c-4906-9fd4-0530b2948fda)&nbsp;
+
+- Enter the provided Raw Key Value Pair in Env Variables and then click on Continue.
+
+  - Key: CONFIG_FILE
+
+  - Value: /root/config/config.yaml
+
+![Screenshot 2023-06-23 131001](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/14c2bad9-98f8-46cb-aae6-bd61de934dd1)&nbsp;
+
+- Enter the readiness health check provided details below and then click on Continue.
+
+  - Execution Type: URL or Path
+
+  - URL or Path: /employee/healthz
+
+  - Port: 8083
+
+  - Delay: 20
+
+  - Period: 5
+
+  - Timeouts: 10
+
+  - Failure: 3
+
+![Screenshot 2023-06-23 132341](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/80e5f1df-db0a-494a-9d0a-49dd8b89b77a)&nbsp;
+
+- Leave rest of the values as default and then click on Submit.
+
+![Screenshot 2023-06-23 132826](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/af2c8e59-37fa-44b2-8456-b3ac8dc0b1e0)&nbsp;
 
 - Let's deploy the image
 
