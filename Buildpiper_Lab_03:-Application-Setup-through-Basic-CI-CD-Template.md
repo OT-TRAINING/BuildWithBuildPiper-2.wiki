@@ -85,7 +85,7 @@ Step 4: Click on `Save and Continue`.
 ## **Deployment**
  
 ---
-**Note** 
+## **Note** 
 
 Before proceeding ahead with the deployment. We need to need to update a config.yaml
 
