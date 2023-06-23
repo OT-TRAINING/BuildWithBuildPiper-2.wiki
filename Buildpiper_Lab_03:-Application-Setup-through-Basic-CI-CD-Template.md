@@ -103,7 +103,7 @@ Before proceeding ahead with the deployment. We need to need to update a config.
 ---
 elasticsearch:
   enabled: true
-  host: http://empms-es:9200
+  host: http://<Update your service name of your db>:9200
   username: elastic
   password: elastic
 
@@ -112,7 +112,7 @@ employee:
 
 ```
 
-![Screenshot 2023-06-23 181520](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/d51c7bc2-871e-4401-9e13-6ba5d17cd6a0)&nbsp;
+![Screenshot 2023-06-23 183833](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/8b80f7f2-a752-4966-8097-d4e880ac336a)&nbsp;
 
 - Click on Save.
 ---
