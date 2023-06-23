@@ -38,7 +38,7 @@ Follow the steps below for onboarding the application.
 
 - As we can see that our Build Job completed successfully. 
 
-![Screenshot 2023-06-23 114825](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/de648bf2-8be5-40d6-af30-3dd20f3ef3a8)&nbsp;
+![Screenshot 2023-06-23 124645](https://github.com/OT-TRAINING/BuildWithBuildPiper-2/assets/13820265/9a91a9e3-5e1d-4dc1-a2b7-1ffa46598bba)&nbsp;
 
 ## **Deployment**
 
