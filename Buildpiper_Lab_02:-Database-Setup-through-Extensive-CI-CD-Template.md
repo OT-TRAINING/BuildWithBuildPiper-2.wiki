@@ -2,7 +2,7 @@
 
 As we are already done with the Basic CI/CD. Let's move ahead with the Extensive CI/CD. We will use the [Repo Link](https://github.com/opstree/OT-Microservices).
 
-### Let's Begin
+## Let's Begin
 
 In this section of the lab, we'll onboard the teamname-database service under your team-application.
 
