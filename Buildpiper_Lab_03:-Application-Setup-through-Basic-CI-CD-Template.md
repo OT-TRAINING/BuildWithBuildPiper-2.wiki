@@ -2,7 +2,7 @@
 
 As we have already set up the Database. 
 
-### Let's Begin
+## Let's Begin
 
 In this section of the lab, we'll onboard the teamname-microservice Service under your team-application.
 
