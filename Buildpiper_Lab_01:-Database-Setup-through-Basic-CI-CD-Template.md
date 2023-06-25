@@ -2,7 +2,7 @@
 
 Before proceeding with the Microservice deployment it is a must to have the Database setup done. We have attached [Repo Link](https://github.com/opstree/OT-Microservices) for your reference.
 
-### Let's Begin
+## Let's Begin
 
 In this section of the lab, we'll onboard the teamname-database Service under your team-application.
 
